@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">AzurIce's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 759, Total Commits  (last year) : 3032, Total PRs: 278, Total Issues: 227, Contributed to (last year): 20</desc>
+        <desc id="descId">Total Stars Earned: 759, Total Commits  (last year) : 3018, Total PRs: 278, Total Issues: 227, Contributed to (last year): 20</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.097230397105182;
+        stroke-dashoffset: 12.097600793212738;
       }
     }
   
