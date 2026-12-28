@@ -20,9 +20,9 @@ Here are some ideas to get you started:
 - :mortar_board: BJTU School of Software Engineering 
 - 🔭 Working on [ice](https://github.com/AzurIce/ice), a Minecraft Cli Helper to manage mods and host servers
 - 🔭 Working on [ranim](https://github.com/AzurIce/ranim), an animation engine implemented in rust, inspired by [3b1b/manim](https://github.com/3b1b/manim) and [jkjkil4/JAnim](https://github.com/jkjkil4/JAnim)
-- 🔭 Working on [notist](https://github.com/AzurIce/notist), an extensible document language.
+- 🔭 Working on [notist](https://github.com/AzurIce/notist), an extensible document compile framework and toolchain with a static language `.not`.
 - 🔭 Working on [celestite](https://github.com/AzurIce/celestite), a note app for [notist](https://github.com/AzurIce/notist).
-- 🔭 Working on [icexiv](https://github.com/icexiv), Final Fatasy Tools Universe, db, market, ... (WIP)
+- 🔭 Working on [icexiv](https://github.com/icexiv), Final Fatasy 14 Tools Universe, db, market, ... (WIP)
 - 🌱 Learning <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/brands/rust.svg" width="16" height="16"> Rust and Game Dev related things
 - ⚡ Skills - Full stack
   - Language: Rust, Golang, Python, C/CPP, Java, JS/TS, ...
